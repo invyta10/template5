@@ -3,7 +3,7 @@ const OrganizationSection = () => {
     <section className="section organization">
       <h2>Organizational aspects</h2>
       <p>Download Whatsapp and then text me at:</p>
-      <p className="organization-number">77703620879</p>
+      <p className="organization-number">9099099922</p>
       <p>to confirm so I can add you to our wedding group chat.</p>
       <p>Get euros either from your bank beforehand or at the airport.</p>
       <h3>Traveling in Italy</h3>

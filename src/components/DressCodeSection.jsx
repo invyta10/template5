@@ -3,7 +3,7 @@ const DressCodeSection = () => {
     <section className="section dresscode">
       <h2>Dress code</h2>
       <p className="dress-intro">
-        We would be very happy if your outfit reflects the spirit of our Italian
+        We would be very happy if your outfit reflects the spirit of our Paris
         adventure — black tie
       </p>
 

@@ -9,14 +9,14 @@ const HeroSection = () => {
           </div>
           <span className="meta-divider" />
           <div>
-            <p className="meta-value">Amalfi</p>
+            <p className="meta-value">Paris</p>
             <p className="meta-label">place</p>
           </div>
         </div>
         <div className="hero-title">
-          <p className="hero-names">Bethany &amp; Ted</p>
+          <p className="hero-names">Olivia &amp; James</p>
           <h1>Things to know before we go!</h1>
-          <p className="hero-subtitle">Get ready for our Italian adventure!</p>
+          <p className="hero-subtitle">Get ready for our Paris adventure!</p>
         </div>
       </div>
     </section>
