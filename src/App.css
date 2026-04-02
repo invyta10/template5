@@ -329,11 +329,11 @@ body {
 }
 
 .dress-main {
-  height: 300px;
+  height: 240px;
   border-radius: 18px;
-  background-image: url('/dress-code.avif');
+  background-image: url('/bridesmaid.png');
   background-size: cover;
-  background-position: center;
+  background-position: center top;
 }
 
 .dress-row {
@@ -350,20 +350,20 @@ body {
 }
 
 .dress-left {
-  background-image: url('/dress-code1.avif');
+  background-image: url('/couple2.png');
 }
 
 .dress-right {
-  background-image: url('/dress-code2.avif');
+  background-image: url('/dress-code2.png');
 }
 
 .dress-men {
-  background-image: url('/dress-code3.avif');
+  background-image: url('/black-tux.png');
   height: 180px;
 }
 
 .dress-couple {
-  background-image: url('/dress-code4.avif');
+  background-image: url('/couple.png');
   height: 180px;
 }
 
@@ -790,11 +790,11 @@ body {
   }
 
   .dress-main {
-    height: 210px;
+    height: 300px;
   }
 
   .dress-card {
-    height: 170px;
+    height: 240px;
   }
 
   .location-hero {
