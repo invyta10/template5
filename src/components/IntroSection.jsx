@@ -30,14 +30,14 @@ const IntroSection = () => {
     <section className="section intro">
       <h2>Dear friends and family!</h2>
       <p>
-        As our Paris adventure approaches, I wanted to send along a few final
+        As our Udaipur wedding celebration approaches, I wanted to send along a few final
         details and helpful tips to make the trip as smooth and enjoyable as
         possible.
       </p>
       <p>
         From travel logistics to little cultural nuances, this guide covers
-        everything you’ll want to know before you take off. C&apos;est l&apos;heure, Paris
-        vous attend!
+        everything you’ll want to know before you take off. Udaipur is ready to
+        welcome you!
       </p>
       <div className="countdown">
         <p className="countdown-label">The adventure starts in:</p>

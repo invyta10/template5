@@ -7,20 +7,24 @@ const TimelineSection = () => {
           <h3>August 31st</h3>
           <ul>
             <li>
+              <span className="time">8 AM</span>
+              <span className="detail">Mehendi time · get your henna done</span>
+            </li>
+             <li>
               <span className="time">10 AM</span>
-              <span className="detail">Boat will leave the dock</span>
+              <span className="detail">Mandap ceremony · blessings and rituals</span>
             </li>
             <li>
-              <span className="time">2 PM</span>
-              <span className="detail">Return to dock · Towels, light lunch and drinks provided</span>
+              <span className="time">1 PM</span>
+              <span className="detail">Haldi ceremony · turmeric blessings and fun photos</span>
             </li>
             <li>
-              <span className="time">2 PM to 7 PM</span>
-              <span className="detail">Get refreshed and ready for the night before!</span>
+              <span className="time">6 PM</span>
+              <span className="detail">Sangeet night · music, dance, and dinner</span>
             </li>
             <li>
-              <span className="time">7:15 PM</span>
-              <span className="detail">Meet at O&apos;Parruchiano</span>
+              <span className="time">9 PM</span>
+              <span className="detail">Family meet &amp; blessing ceremony</span>
             </li>
           </ul>
         </div>
@@ -28,12 +32,16 @@ const TimelineSection = () => {
           <h3>September 1st</h3>
           <ul>
             <li>
-              <span className="time">3:30 PM</span>
-              <span className="detail">Shuttles will depart from Piazza Tasso</span>
+              <span className="time">4 PM</span>
+              <span className="detail">Baraat arrival · groom&apos;s procession</span>
             </li>
             <li>
-              <span className="time">11:45 PM</span>
-              <span className="detail">Shuttles will return</span>
+              <span className="time">6 PM</span>
+              <span className="detail">Wedding ceremony · pheras &amp; vows</span>
+            </li>
+            <li>
+              <span className="time">8:30 PM</span>
+              <span className="detail">Reception · dinner and celebration</span>
             </li>
           </ul>
         </div>

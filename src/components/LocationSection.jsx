@@ -4,15 +4,15 @@ const LocationSection = () => {
       <h2>The location</h2>
       <div className="location-map">
         <iframe
-          title="Chateau Belle Rose, Paris, France"
-          src="https://www.google.com/maps?q=Chateau%20Belle%20Rose,%20Paris,%20France&output=embed"
+          title="Udaipur, Rajasthan, India"
+          src="https://www.google.com/maps?q=Udaipur,%20Rajasthan,%20India&output=embed"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         />
       </div>
       <div className="location-signoff">
         <p>See you soon!</p>
-        <p className="names">Olivia and James</p>
+        <p className="names">Sneh and Sakshi</p>
         <p className="heart">♡</p>
       </div>
     </section>

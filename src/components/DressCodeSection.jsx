@@ -3,8 +3,8 @@ const DressCodeSection = () => {
     <section className="section dresscode">
       <h2>Dress code</h2>
       <p className="dress-intro">
-        We would be very happy if your outfit reflects the spirit of our Paris
-        adventure — black tie
+        We would be very happy if your outfit reflects the spirit of our Indian
+        wedding — festive traditional or elegant formal
       </p>
 
       <div className="dress-images">
@@ -35,8 +35,8 @@ const DressCodeSection = () => {
             <div className="step-media dress-card dress-men" />
             <div className="step-content">
               <div className="arrow-note arrow-right">
-                <span>La dolce</span>
-                <span>vita style</span>
+                <span>Celebration</span>
+                <span>Reception</span>
               </div>
             </div>
           </div>
